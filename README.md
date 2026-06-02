@@ -2,6 +2,9 @@
 
 MeetMind-AI is a production-grade AI-powered **Meeting Intelligence and Action Tracking System**. It ingests meeting transcripts, executes structured and strictly-grounded summaries, decision audits, and action-item extractions using the Google Gemini API (incorporating citation-validation checks to eliminate hallucinations), schedules cron-based reminder tasks, and posts alerts directly to users using the Telegram Bot API.
 
+🌐 **Live Deployment URL**: [https://meetmindai.onrender.com](https://meetmindai.onrender.com)  
+📖 **Interactive API Documentation (Swagger)**: [https://meetmindai.onrender.com/docs](https://meetmindai.onrender.com/docs)
+
 ---
 
 ## 🛠️ Tech Stack & Features
