@@ -14,6 +14,16 @@ const authController = new AuthController();
 const meetingsController = new MeetingsController();
 const actionItemsController = new ActionItemsController();
 
+// Home / Welcome Route
+router.get('/', (req: Request, res: Response) => {
+  res.status(200).json({
+    success: true,
+    message: "MeetMind-AI API is running 🚀",
+    docs: "/docs",
+    health: "/health"
+  });
+});
+
 // Health Check Endpoint
 router.get('/health', (req: Request, res: Response) => {
   res.status(200).json({ status: 'UP' });
