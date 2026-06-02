@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '3000:3000'
+    environment:
+      - PORT=3000
+      - NODE_ENV=development
+      - MONGO_URI=mongodb://db:27017/meetmind-ai
+      - JWT_SECRET=supersecretjwtkeyfordockercomposeenv2026
+      - JWT_EXPIRES_IN=24h
+      - GEMINI_API_KEY=mock_gemini_key_for_testing
+      - TELEGRAM_BOT_TOKEN=mock_telegram_token_for_testing
+    depends_on:
+      - db
+
+  db:
+    image: mongo:6.0
+    ports:
+      - '27017:27017'
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
